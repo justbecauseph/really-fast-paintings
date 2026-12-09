@@ -49,7 +49,7 @@ dependencies {
     implementation "net.fabricmc:fabric-loader:${project.loader_version}"
     implementation "net.fabricmc.fabric-api:fabric-api:${project.fabric_api_version}"
 
-    // Optional Distant Decorations 2.0.0 API for Minecraft 26.3 (Modrinth version LXYagyFH).
+    // Optional Distant Decorations API (compileOnly against 2.0.0 Modrinth version LXYagyFH while 3.0.0 public API is unchanged and not yet published for 26.4).
     compileOnly "maven.modrinth:distant-decorations:LXYagyFH"
 
     // Example: -PdistantDecorationsRuntimeJar=C:/path/to/distant-decorations.jar

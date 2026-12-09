@@ -6,6 +6,7 @@ import me.justbecause.fastpaintings.block.entity.PaintingBlockEntity;
 import me.justbecause.fastpaintings.painting.PaintingConversionService;
 import net.fabricmc.fabric.api.command.v2.CommandRegistrationCallback;
 import net.minecraft.commands.CommandBuildContext;
+import net.minecraft.commands.CommandPermissionLevels;
 import net.minecraft.commands.CommandSourceStack;
 import net.minecraft.commands.Commands;
 import net.minecraft.core.BlockPos;
@@ -40,7 +41,7 @@ public final class PaintingMigrationCommand {
     ) {
         dispatcher.register(
                 Commands.literal("fastpaintings")
-                        .requires(Commands.hasPermission(Commands.LEVEL_GAMEMASTERS))
+                        .requires(Commands.hasPermission(CommandPermissionLevels.LEVEL_GAMEMASTERS))
                         .then(Commands.literal("stats").executes(PaintingMigrationCommand::runStats))
                         .then(Commands.literal("convert").executes(PaintingMigrationCommand::runConvert))
                         .then(Commands.literal("restore").executes(PaintingMigrationCommand::runRestore))

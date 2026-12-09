@@ -21,7 +21,7 @@ import net.minecraft.world.level.block.DiodeBlock;
 import net.minecraft.world.level.block.EntityBlock;
 import net.minecraft.world.level.block.HorizontalDirectionalBlock;
 import net.minecraft.world.level.block.SimpleWaterloggedBlock;
-import net.minecraft.world.level.block.SoundType;
+import net.minecraft.world.level.block.sounds.BlockSoundSets;
 import net.minecraft.world.level.block.entity.BlockEntity;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.block.state.StateDefinition;
@@ -64,7 +64,7 @@ public class PaintingBlock extends HorizontalDirectionalBlock implements EntityB
                 .noCollision()
                 .noOcclusion()
                 .instabreak()
-                .sound(SoundType.WOOL)
+                .sound(BlockSoundSets.WOOL)
                 .pushReaction(PushReaction.POPPED)
                 .isRedstoneConductor((state, level, pos) -> false));
     }
@@ -176,7 +176,7 @@ public class PaintingBlock extends HorizontalDirectionalBlock implements EntityB
 
     @Override
     public FluidState getFluidState(BlockState state) {
-        return state.getValue(WATERLOGGED) ? Fluids.WATER.getSource(false) : super.getFluidState(state);
+        return state.getValue(WATERLOGGED) ? Fluids.WATER.getSource() : super.getFluidState(state);
     }
 
     @Override
