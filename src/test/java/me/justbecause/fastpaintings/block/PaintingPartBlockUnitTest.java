@@ -275,7 +275,7 @@ public class PaintingPartBlockUnitTest {
     }
 
     @Test
-    @DisplayName("PaintingBlock and PaintingPartBlock configure PushReaction.POPPED for 26.3 compatibility")
+    @DisplayName("PaintingBlock and PaintingPartBlock configure PushReaction.POPPED for 26.4 compatibility")
     void testPushReactionPopped() {
         assertEquals(PushReaction.POPPED, ModRegistry.PAINTING_BLOCK.defaultBlockState().getPistonPushReaction(),
                 "PaintingBlock must declare PushReaction.POPPED");
